@@ -1,0 +1,6 @@
+{
+  "name": "Creative 2048 Retro",
+  "description": "An interactive 2048 game featuring retro synthesized sound effects, customizable theme skins, game size adjustment, undo functionality, local stats, and a global leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
